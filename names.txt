@@ -1,0 +1,7 @@
+pravin
+palani
+karthi
+vak
+dilli
+tarus;sii
+acho "${myArray[3]}"
